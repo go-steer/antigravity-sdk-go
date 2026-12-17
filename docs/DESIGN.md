@@ -486,6 +486,7 @@ say which one in the commit.
 
 `GOTOOLCHAIN=auto` fetches 1.26.12 automatically.
 
-`tracing/` declares `go 1.25.0`, because the OpenTelemetry API requires it.
+`tracing/` declares `go 1.26.0`, because the OpenTelemetry API requires it
+(v1.47.0, the release that fixes GO-2026-6974, moved its floor from 1.25).
 That is a floor on the tracing module's consumers only, which is another reason
 it is a separate module.

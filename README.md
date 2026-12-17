@@ -325,7 +325,7 @@ cycles or an artificial layering; a single import is also less to remember.
 `go.mod` declares `go 1.24` with `toolchain go1.26.12`. The `go` directive is the
 minimum a consumer needs, so it stays low; the toolchain line pins what this
 repository builds with, and `GOTOOLCHAIN=auto` fetches it. The `tracing` module
-requires `go 1.25`, since the OpenTelemetry API does.
+requires `go 1.26`, since the OpenTelemetry API does (from v1.47.0).
 
 ## Development
 

@@ -12,6 +12,14 @@ in [`CONTRIBUTING.md`](./CONTRIBUTING.md).
 
 ## [Unreleased]
 
+### Security
+
+- **`tracing` requires OpenTelemetry v1.47.0, which fixes GO-2026-6974** (an
+  attribute value length limit bypass in `otel/sdk`). OpenTelemetry v1.47.0
+  needs Go 1.26, so the `tracing` module's `go` directive moves from 1.25.0 to
+  1.26.0; the root module's stays at 1.24. The repository now builds with Go
+  1.26.12 (`toolchain` line), the latest 1.26 patch.
+
 ### Added
 
 - Initial Go port of the [Google Antigravity SDK for
