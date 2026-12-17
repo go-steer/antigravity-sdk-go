@@ -5,7 +5,7 @@ module github.com/go-steer/antigravity-sdk-go/tracing
 // only on the projects that opt into it.
 go 1.25.0
 
-toolchain go1.26.7
+toolchain go1.26.12
 
 // The SDK is not published yet, so the parent module is resolved from the
 // repository rather than the module proxy.

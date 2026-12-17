@@ -477,14 +477,14 @@ worth having: that no hand-written package arrives unmeasured.
 
 ## 8. Go version
 
-`go.mod` declares `go 1.24` with `toolchain go1.26.7`. The split is
+`go.mod` declares `go 1.24` with `toolchain go1.26.12`. The split is
 intentional: the `go` directive is the **minimum version a consumer needs**, so
 it stays low for compatibility, while `toolchain` pins what this repository
 builds with. **Do not raise the `go` directive to get a newer toolchain** —
 raise it only when the code genuinely requires a newer language feature, and
 say which one in the commit.
 
-`GOTOOLCHAIN=auto` fetches 1.26.7 automatically.
+`GOTOOLCHAIN=auto` fetches 1.26.12 automatically.
 
 `tracing/` declares `go 1.25.0`, because the OpenTelemetry API requires it.
 That is a floor on the tracing module's consumers only, which is another reason

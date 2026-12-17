@@ -2,7 +2,7 @@ module github.com/go-steer/antigravity-sdk-go/examples/deep_dives/observability_
 
 go 1.25.0
 
-toolchain go1.26.7
+toolchain go1.26.12
 
 replace github.com/go-steer/antigravity-sdk-go => ../../../
 
